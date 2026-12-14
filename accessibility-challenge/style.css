@@ -1,0 +1,281 @@
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f4f4f4;
+
+}
+
+header {
+
+    background-color: #333;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 25px 40px;
+
+}
+
+.menu-button {
+
+    background: none;
+
+    border: none;
+
+    color: white;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+}
+
+.logo {
+
+    background-color: white;
+
+    color: #333;
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-weight: bold;
+
+}
+
+
+
+.banner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 60px 40px;
+
+    gap: 30px;
+
+    background-color: #eeeeee;
+
+}
+
+.banner-text {
+
+    flex: 1;
+
+}
+
+.banner-text h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+    color: #333;
+
+}
+
+.banner-text p {
+
+    font-size: 18px;
+
+    margin-bottom: 25px;
+
+    color: #555;
+
+}
+
+.banner-text button {
+
+    background-color: #d4a017;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    cursor: pointer;
+
+    border-radius: 5px;
+
+}
+
+.banner-images {
+
+    flex: 1;
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+.banner-images img {
+
+    width: 50%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+}
+
+
+
+.advantages {
+
+    text-align: center;
+
+    padding: 60px 40px;
+
+    background-color: white;
+
+}
+
+.advantages h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+    color: #333;
+
+}
+
+.advantages p {
+
+    font-size: 17px;
+
+    color: #666;
+
+    margin-bottom: 35px;
+
+}
+
+.advantage-images {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+
+}
+
+.advantage-images img {
+
+    width: 30%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+}
+
+.advantages button {
+
+    background-color: #d4a017;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 30px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+.content-section {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding: 60px 40px;
+
+    background-color: #f4f4f4;
+
+}
+
+.content-text {
+
+    flex: 1;
+
+}
+
+.content-section h2 {
+
+    color: #333;
+
+    margin-bottom: 20px;
+
+}
+
+.content-features {
+
+    display: flex;
+
+    gap: 30px;
+
+    margin-top: 25px;
+
+}
+
+.content-section img {
+
+    width: 40%;
+
+    border-radius: 10px;
+
+}
+
+.content-section p {
+
+    line-height: 1.6;
+
+    color: #555;
+
+}
